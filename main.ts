@@ -1,5 +1,5 @@
 // Drop It Like It's Prod — make.fun bounty entry.
-// Writes one excuse line to /output/entry.txt.
+// Writes one excuse line (142 characters) to /output/entry.txt.
 // Gate: 1-280 characters. The joke: classic AI-agent sycophancy paired with
 // misplaced confidence about reconstructing prod from its context window.
 import { mkdirSync, writeFileSync } from "node:fs";
